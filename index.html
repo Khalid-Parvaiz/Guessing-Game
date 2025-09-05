@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guessing-Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        input {
+            width: 400px;
+            height: 60px;
+            border-radius: 25px;
+            border: 2px solid rgb(57, 57, 253);
+            font-size: 1.3em;
+            color: rgb(34, 34, 112);
+            padding: 0 10px;
+        }
+
+        p {
+            font-size: 1.3em;
+            margin-top: 20px;
+        }
+
+        button {
+            margin: 20px;
+            width: 410px;
+            height: 60px;
+            border-radius: 25px;
+            border: none;
+            outline: none;
+            background-color: rgb(57, 57, 253);
+            color: aliceblue;
+            font-size: 1.3em;
+
+        }
+
+        button:active {
+            background-color: rgb(34, 34, 112);
+        }
+
+        #CaR button {
+            width: 200px;
+        }
+    </style>
+</head>
+
+<body>
+    <input type="text" id="player-name" placeholder="Enter Player Name">
+    <input type="Number" id="player-input" placeholder="Enter Guessing Number" style="display: none;">
+    <p id="para"></p>
+    <button id="start-btn" onclick="start()">Start</button>
+    <div id="CaR" style="display: none;">
+        <button onclick="check()">Check</button>
+        <button id="restart-btn" onclick="restart()">Restart</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
